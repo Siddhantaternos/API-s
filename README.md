@@ -1,10 +1,3 @@
-Below is a **clean, structured, no-BS README** you can push straight to GitHub.
-It’s written for **any learner** (students, developers, data folks, curious humans), not tied to one role, and avoids buzzword nonsense.
-
-You can copy–paste this as `README.md`.
-
----
-
 # APIs — A Practical Introduction for Everyone
 
 ## What this repository is about
