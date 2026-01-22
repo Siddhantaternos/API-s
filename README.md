@@ -8,7 +8,7 @@ APIs are one of the core building blocks of modern software. Whether you are a:
 
 * student
 * data analyst
-* data scientist
+* data scientist 
 * backend developer
 * frontend developer
 * automation engineer
